@@ -1,3 +1,3 @@
 Welcome to the mogul-christmas wiki!
 
-- **Versions & Previews**
+- [Versions and Previews](https://github.com/KendallDoesCoding/mogul-christmas/wiki/Versions-&-Releases)
