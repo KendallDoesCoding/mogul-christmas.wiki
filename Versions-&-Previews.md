@@ -1,6 +1,6 @@
 For updates on the website, we've written it as Version and for updates on Github we've written it as a Release, for Releases, we've provided a complete change log.
 
-**Disclaimer: This only has 25 releases, at the time of writing this (17th Feb 2021, 1am IST) there are 19 more releases not added to this list.**
+**Disclaimer: This only has 25 releases, at the time of writing this (16th April 2022, 12:12pm IST) there are 59 more releases not added to this list.**
 
 # Version 1.0
 
